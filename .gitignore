@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Tests, couverture, outils d'analyse
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Éditeurs ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Systèmes de fichiers ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Spécifique au projet ---
+
+# Rapports générés : régénérables à volonté, et l'horodatage « Généré le »
+# de l'en-tête change à chaque exécution, ce qui salit les diffs pour rien.
+synthese_offres.md
+
+# Vos offres réelles restent locales : un CSV de recherche d'emploi n'a pas
+# à finir sur GitHub. Seul le jeu d'essai est suivi.
+# Pour suivre un CSV malgré tout : git add -f mon_fichier.csv
+*.csv
+!exemple_offres.csv
